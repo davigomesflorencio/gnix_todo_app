@@ -6,12 +6,19 @@
 //
 
 import SwiftUI
+import CoreData
 
 @main
-struct gnix_todo_appApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+struct MyApp: App {
+  // Provide the shared persistence controller
+  let persistenceController = PersistenceController.shared
+  
+  var body: some Scene {
+    WindowGroup {
+      ContentView()
+        .environment(\.managedObjectContext, persistenceController.container.viewContext)
+        .environmentObject(IconNames())
+        
     }
+  }
 }

@@ -7,12 +7,8 @@
 
 import SwiftUI
 
-struct ThemeModel: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
-
-#Preview {
-    ThemeModel()
+struct ThemeModel: Identifiable{
+  let id:Int
+  let themeName:String
+  let themeColor:Color
 }

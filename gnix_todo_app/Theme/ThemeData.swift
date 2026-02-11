@@ -7,12 +7,8 @@
 
 import SwiftUI
 
-struct ThemeData: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
-
-#Preview {
-    ThemeData()
-}
+let themeData: [ThemeModel] = [
+  ThemeModel(id: 0, themeName: "Pink theme", themeColor: Color.pink),
+  ThemeModel(id: 1, themeName: "Blue theme", themeColor: Color.blue),
+  ThemeModel(id: 2, themeName: "Green theme", themeColor: Color.green)
+]

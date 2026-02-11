@@ -8,11 +8,29 @@
 import SwiftUI
 
 struct FormRowStaticView: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+  
+  var icon :String
+  var firstText:String
+  var secondText:String
+  
+  var body: some View {
+    HStack{
+      ZStack{
+        RoundedRectangle(cornerRadius: 8,style: .continuous)
+          .fill(Color.gray)
+        Image(systemName: icon)
+          .foregroundColor(.white)
+      }
+      .frame(width: 36,height: 36,alignment: .center)
+      
+      Text(firstText).foregroundColor(.gray)
+      Spacer()
+      Text(secondText)
     }
+  }
 }
 
-#Preview {
-    FormRowStaticView()
+#Preview(traits: .fixedLayout(width: 375, height: 60)){
+  FormRowStaticView(icon: "gear", firstText: "Application", secondText: "Todo")
+    .padding()
 }

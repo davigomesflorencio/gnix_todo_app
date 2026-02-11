@@ -19,7 +19,7 @@ struct PersistenceController {
     let container: NSPersistentContainer
 
     init(inMemory: Bool = false) {
-        container = NSPersistentContainer(name: "gnix_todo_app")
+        container = NSPersistentContainer(name: "Todo_App")
         if inMemory {
             let description = NSPersistentStoreDescription()
             description.type = NSInMemoryStoreType
